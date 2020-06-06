@@ -54,3 +54,19 @@ entities.createEntity({
 ```
 
 For more reading on typedefs, you can visit [the Haxe manual](https://haxe.org/manual/type-system-typedef.html).
+
+## Collision between libraries
+
+If you use third-party libraries using `ecso` alongside your project, you might end up with component collisions. This is the case when you get errors such as:
+- `[ECSO] Cannot redefine x's type`
+- `[ECSO] Cannot downcast component x`
+- `[ECSO] Cannot upcast component x`.
+
+Do not panic. To address this, `ecso` provides the possibility to define different contexts to isolate components from each other. In fact, `EntityGroup` itself is a context where each created entity belongs to, and where each component have a unique type. You can [create your own contexts](In-depth-Contexts) instead of the default `EntityGroup`, and isolate your component definitions from external code:
+```haxe
+var myGroup = new MyGroup();
+myGroup.createEntity({ someComponent : SomeType });
+
+var otherGroup = new EntityGroup();
+otherGroup.createEntity({ someComponent : AnotherType });
+```
