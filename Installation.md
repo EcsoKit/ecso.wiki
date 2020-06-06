@@ -1,16 +1,22 @@
-`ecso` is currently experimental and doesn't provide binaries yet. For now, you will have to build the project from source by following the steps below.
+As `ecso` is currently experimental and in early development, there aren't binaries provided yet. You can install `ecso` from source by following the steps below.
 
-# Build Instructions
+## Building from source
 
-As `ecso` is a compiler plugin, you have to use Haxe from source. To setup Haxe for development, please follow [these instructions](https://github.com/HaxeFoundation/haxe/blob/development/extra/BUILDING.md).
+#### 1. Setup Haxe for development
 
-Then run the following:
+Please follow [these instructions](https://github.com/HaxeFoundation/haxe/blob/development/extra/BUILDING.md).
+
+#### 2. Get `ecso` sources
+
 ```
 $ cd path/to/dev/haxe/plugins/ecso
 $ git clone https://github.com/EcsoKit/ecso.git
 $ haxelib dev ecso .
 ```
-And finally, run the build command from the Haxe directory:
+
+#### 3. Build Haxe and `ecso`
+
+Execute the following command from `path/to/dev/haxe`:
 ```
 # On Unix
 $ make PLUGIN=ecso plugin
@@ -18,6 +24,10 @@ $ make PLUGIN=ecso plugin
 # On Windows
 $ make -f Makefile.win PLUGIN=ecso plugin
 ```
-(This will build for your current OS only.)
+This will build for your current OS only.
 
-To use `ecso` in a Haxe project, simply add `-L ecso` to your compilation flags.
+You can run this build command every time you edit `ecso`'s sources.
+
+#### 4. Use `ecso` in your project
+
+Add `-L ecso` to your compilation flags.
