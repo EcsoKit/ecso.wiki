@@ -1,4 +1,7 @@
 * [[Home]]
 * [[Getting Started]]
   * [[Installation]]
-  * [[Tutorial]]
+  * [[Get the basics]]
+* [[In-depth]]
+  * [[Components]]
+  * [[Systems]]
