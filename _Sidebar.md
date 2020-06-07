@@ -8,4 +8,4 @@
   * [[Contexts]]
 * [[Debugging]]
   * [[Ecso's profiler]]
-  * [Plugin code](Debugging-In-OCaml)
+  * [Plugin code](OCaml-Debugging-Hints)
