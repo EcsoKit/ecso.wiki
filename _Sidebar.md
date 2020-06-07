@@ -6,3 +6,6 @@
   * [[Components]]
   * [[Systems]]
   * [[Contexts]]
+* [[Debugging]]
+  * [[Ecso's profiler]]
+  * [Plugin code](Debugging-In-OCaml)
