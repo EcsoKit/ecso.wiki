@@ -3,9 +3,11 @@
   * [[Installation]]
   * [[Get the basics]]
 * [[In-depth]]
+  * [[Entities]]
   * [[Components]]
   * [[Systems]]
   * [[Contexts]]
+  * [[Archetypes]]
 * [[Debugging]]
   * [[Ecso's profiler]]
   * [Plugin code](OCaml-Debugging-Hints)
