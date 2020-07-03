@@ -1,4 +1,13 @@
-As `ecso` is currently experimental and in early development, there aren't binaries provided yet. You can install `ecso` from source by following the steps below.
+As `ecso` is currently experimental and in early development, there aren't official binaries provided yet. You can install `ecso` from the nightly builds or from source by following the steps below.
+
+## Nightly builds
+
+You can access the CI builds to install both Haxe and Ecso. Browse the [list of runs](https://github.com/EcsoKit/ecso/actions), and pick up any build to see the available artifacts. Be aware that you must use Ecso with the associated Haxe build:
+
+1. Download and install the right Haxe binaries for your os between `win64Binaries`/`win32Binaries`, `macBinaries`, and `linuxBinaries`.
+2. Download `ecso` and run `haxelib install ecso.zip`.
+
+Note: when build dependencies don't change from a run to another, you *should* be able to use the previous version of Haxe's artifacts with the newest version of Ecso.
 
 ## Building from source
 
