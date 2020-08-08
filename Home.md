@@ -1,4 +1,4 @@
-`ecso` is a powerful Entity-Component-System framework designed for high-level code analyses and aims for a clean and easy to learn API. It is currently highly experimental, and small to no effort as been made towards performances yet. To know more about the ECS architecture, you can visit [the wikipedia page](https://en.wikipedia.org/wiki/Entity_component_system).
+`ecso` is a powerful Entity-Component-System framework designed for high-level code analyses and aims for a clean and easy to learn API. It is currently highly experimental, and small to no effort as been made towards performance yet. To know more about the ECS architecture, you can visit [the wikipedia page](https://en.wikipedia.org/wiki/Entity_component_system).
 
 The main motivation behind `ecso` is to provide a core ECS library that harmonizes intrinsically with Haxe semantics. The terms used in `ecso` are as follow:
 - [entities](Entities): are the objects of the game/application.
