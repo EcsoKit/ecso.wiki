@@ -18,8 +18,8 @@ Please follow [these instructions](https://github.com/HaxeFoundation/haxe/blob/d
 #### 2. Get `ecso` sources
 
 ```
-$ cd path/to/dev/haxe/plugins/ecso
-$ git clone https://github.com/EcsoKit/ecso.git
+$ cd path/to/dev/haxe
+$ git clone https://github.com/EcsoKit/ecso.git plugins/ecso
 $ haxelib dev ecso .
 ```
 
