@@ -17,7 +17,7 @@ Please follow [these instructions](https://github.com/HaxeFoundation/haxe/blob/d
 ```
 $ cd path/to/dev/haxe
 $ git clone https://github.com/EcsoKit/ecso.git plugins/ecso
-$ haxelib dev ecso .
+$ haxelib dev ecso plugins/ecso
 ```
 
 #### 3. Build Haxe and `ecso`
