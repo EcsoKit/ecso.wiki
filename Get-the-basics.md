@@ -26,7 +26,7 @@ Groups are adding a small layer of modularity and additional groups can be decla
 
 ℹ️ Note that we use anonymous structures as a convenient way to define entities and to initialize their components. The run-time representation of entities might be very different depending on your build configuration (more details on that soon).
 
-To avoid suprises, we can enfore the archetype of our entity. For clarity, let's first give some names to our components:
+To avoid suprises, we can enfore the [archetype](https://github.com/EcsoKit/ecso/wiki/Archetypes) of our entity. For clarity, let's first give some names to our components:
 
 ```haxe
 typedef Name = { name : String }
