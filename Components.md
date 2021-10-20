@@ -1,5 +1,9 @@
 ## Callbacks
 
+Since `alpha.6`, `ecso` supports the following metadata annotations on abstract fields:
+- `@:ecso.added`: invokes the annotated method when added to an entity.
+- `@:ecso.removed`: invokes the annotated method when removed from an entity.
+
 When considering the following archetype:
 
 ```haxe
